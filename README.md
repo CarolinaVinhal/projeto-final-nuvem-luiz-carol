@@ -6,7 +6,7 @@
 > - Luiz Felipe Campos da Silva — RA 22310854
 > - Carolina Marques Vinhal de Carvalho — RA 22303413
 >
-> **Relatório:** [`docs/relatorio_final_nuvem.pdf`](docs/relatorio_final_nuvem.pdf) · **Evidências:** [`docs/evidencias/`](docs/evidencias/)
+> **Relatório:** [`docs/relatorio_projeto_final_nuvem.pdf`](docs/relatorio_projeto_final_nuvem.pdf) · **Evidências:** [`docs/evidencias/`](docs/evidencias/)
 
 ### Infraestrutura do grupo (dados não sensíveis)
 
